@@ -25,7 +25,7 @@ The navigators Guild created ranks among their adventuring members. The higher t
 * Planesclimber: rank 1
 
 # Heroes
-They are planars that have a knack for combat. The Navigator's Guild created the "Hero System": the formalization of the old pacts navigators made with planar warriors; travelers obtain help to clear the Dungeons and warriors receive part of the loot and a salary in exchange. Warriors all over the (discovered) Planes, can enroll. When a Navigator needed a Hero, they used an invocation circle to teleport randomly one of the enrolled Heroes, and they signed a contract.
+They are planars that have a knack for combat. The Navigator's Guild created the "Hero System": the formalization of the old pacts navigators made with planar warriors; travelers obtain help to clear the Dungeons and warriors receive part of the loot and a salary in exchange. Warriors all over the (discovered) Planes, can enroll. When a Navigator needs a Hero, they use an invocation circle to teleport randomly one of the enrolled Heroes, and they sign a contract (so Heroes are the core of the gacha system).
 
 ## Classes
 Heroes are classified according to their type of combat. 
@@ -47,3 +47,9 @@ Heroes have 7 base stats:
 7. **Penetration (_PEN_)**- Each basic attack lowers enemy defense by this value.
 
 As explained above, there are two hidden stats: critical hit chance, and evasion. These stats are computed in real time in combat. The critical hit chance is the result of `hero's DEX converted to crit (%) - enemy's RES (%)` and then incremented by each consecutive failed crit. Evasion is a type of damage reduction which is basically the result of `hero's DEX - enemy's DEX`.
+
+## Arts
+The way in which Heroes manifest the forces. Each Hero knows two exclusive arts and they must be associated with one of the Hero's elements. These arts have 2 upgrades.
+
+## Jobs
+Alternate versions of a Hero with slightly different design, stats and arts. They can be unlocked by obtaining copies of the same Hero in the gacha.
