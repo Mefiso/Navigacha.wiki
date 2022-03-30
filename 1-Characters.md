@@ -1,1 +1,49 @@
-Explain characters. Races, classes, stats. 
+# Creatures from the Planes (Planars)
+There are many dimensions, known as the Planes of Existence. In each of them, one or more intelligent races exist. Some are more different than others, but all of them share a trait: every creature can control one or two of the seven elements. 
+
+Since the arrival of the travelers and the appearance of the navigation magic, creatures of different Planes have mixed. You can now find people from a race that are not living in their original Plane. 
+
+Known races:
+1. 
+
+# Navigators
+The navigators, or travelers, are creatures that appeared suddenly in 2 different Planes and that were unknown there. They cannot control any of the elements, but instead they have the navigation magic, that allows them to travel between Planes. Navigators call the native races of the Planes "Planars".
+
+The player will take the role of a newly arrived traveler. Travelers have a navigation reservoir that they can use to activate their powers. In gameplay it will translate into invoking Heroes and escaping dungeons. The travelers themselves don't take part in combat directly, instead, they serve as strategists since their navigation powers give them the ability to foresee the course of actions a little bit.
+
+The navigators Guild created ranks among their adventuring members. The higher the rank, the more benefits they have in the Planes where the Guild is established.
+
+* Traveler: top 100%
+* Ranger: top 87%
+* Compass: top 73%
+* Wayfinder: top 61%
+* Pathfinder: top 53%
+* Navigator: top 37%
+* Guide: top 23%
+* Planeswanderer: top 17
+* Planeswalker: top 7
+* Planesclimber: rank 1
+
+# Heroes
+They are planars that have a knack for combat. The Navigator's Guild created the "Hero System": the formalization of the old pacts navigators made with planar warriors; travelers obtain help to clear the Dungeons and warriors receive part of the loot and a salary in exchange. Warriors all over the (discovered) Planes, can enroll. When a Navigator needed a Hero, they used an invocation circle to teleport randomly one of the enrolled Heroes, and they signed a contract.
+
+## Classes
+Heroes are classified according to their type of combat. 
+* **Blademasters**: Strong and/or agile warriors that use some kind of bladed weapon to slash and pierce the enemy. In gameplay combat they swap positions with the enemies they run through.
+* **Juggernauts**: Mighty and bulky warriors that use their unstoppable advance to push enemies and protect allies. They tend to wield slow, big weapons and/or shields. In gameplay combat they push the enemies they run through.
+* **Spellslinger**: Powerful marksman that specializes in ranged attacks/healing. They are usually master users of the elements.
+
+## Elements
+Each hero can control one or two Forces. They determine to which attacks they are vulnerable and to which they are resistant.
+
+## Stats
+Heroes have 7 base stats:
+1. **Health points (_HP_)**- When they drop to 0 they can't fight anymore.
+2. **Attack power (_ATP_)**- Contributes to the _arts _damage and basic attacks.
+3. **Dexterity (_DEX_)**- Offensively contributes to crit(%); defensively to evasion, but damage reduction is computed with hero's DEX - enemy's DEX (with a minimum).
+4. **Defense (_DEF_)**- Damage reduction (%). Can be downgraded in a turn by Penetration (down to a minimum).
+5. **Resistance (_RES_)**- Status failure (%). This is reduced by 1/n where n is the number of successively resisted status. It resets to the original value when the Hero is affected by a status. It also reduces critical hit chance: enemy crit(%) - RES (%) = resulting crit chance; but the resulting chance is increased each failed crit.
+6. **Speed (_SPD_)**- Time to move.
+7. **Penetration (_PEN_)**- Each basic attack lowers enemy defense by this value.
+
+As explained above, there are two hidden stats: critical hit chance, and evasion. These stats are computed in real time in combat. The critical hit chance is the result of `hero's DEX converted to crit (%) - enemy's RES (%)` and then incremented by each consecutive failed crit. Evasion is a type of damage reduction which is basically the result of `hero's DEX - enemy's DEX`.
