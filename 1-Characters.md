@@ -53,3 +53,8 @@ The way in which Heroes manifest the forces. Each Hero knows two exclusive arts 
 
 ## Jobs
 Alternate versions of a Hero with slightly different design, stats and arts. They can be unlocked by obtaining copies of the same Hero in the gacha.
+
+## Heroes database
+[Database](https://docs.google.com/spreadsheets/d/1jusAcLjSbuhm1-r4D0PdW7jWIPmofYZmgCKqtxGKo4Y/edit#gid=583183215)
+
+# Famous characters
