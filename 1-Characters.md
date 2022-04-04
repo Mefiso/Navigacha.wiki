@@ -39,12 +39,12 @@ Each hero can control one or two Forces. They determine which attacks they are v
 ## Stats
 Heroes have 7 base stats:
 1. **Health points (_HP_)**- When they drop to 0 they can't fight anymore.
-2. **Attack power (_ATP_)**- Contributes to the _arts _damage and basic attacks.
-3. **Dexterity (_DEX_)**- Offensively contributes to crit(%); defensively to evasion, but damage reduction is computed with hero's DEX - enemy's DEX (with a minimum).
-4. **Defense (_DEF_)**- Damage reduction (%). Can be downgraded in a turn by Penetration (down to a minimum).
-5. **Resistance (_RES_)**- Status failure (%). This is reduced by 1/n where n is the number of successively resisted status. It resets to the original value when the Hero is affected by a status. It also reduces critical hit chance: enemy crit(%) - RES (%) = resulting crit chance; but the resulting chance is increased each failed crit.
-6. **Speed (_SPD_)**- Time to move.
-7. **Penetration (_PEN_)**- Each basic attack lowers enemy defense by this value.
+2. **Attack power (_ATP_)**- Contributes to the _arts_ damage and basic attacks.
+3. **Dexterity (_DEX_)**- Offensively contributes to crit(%); defensively to evasion, damage reduction is computed using the hero's DEX - enemy's DEX (compared to a floor value).
+4. **Defense (_DEF_)**- Damage reduction (%). Can be decreased in a turn by Penetration (down to a minimum).
+5. **Resistance (_RES_)**- Status failure (%). This is reduced by 1/n where n is the number of successively resisted status. It resets to the original value when the Hero is affected by a status. It also reduces critical hit chance: enemy crit(%) - RES (%) = resulting crit chance; the resulting chance is increased for each failed crit.
+6. **Speed (_SPD_)**- Determines the time a Hero is allowed to move for in Move phase.
+7. **Penetration (_PEN_)**- Each basic attack lowers enemy defense by this value, it gets reset to its' original value every turn.
 
 As explained above, there are two hidden stats: critical hit chance, and evasion. These stats are computed in real time in combat. The critical hit chance is the result of `hero's DEX converted to crit (%) - enemy's RES (%)` and then incremented by each consecutive failed crit. Evasion is a type of damage reduction which is basically the result of `hero's DEX - enemy's DEX`.
 
