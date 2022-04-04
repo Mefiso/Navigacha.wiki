@@ -40,7 +40,7 @@ Each hero can control one or two Forces. They determine which attacks they are v
 Heroes have 7 base stats:
 1. **Health points (_HP_)**- When they drop to 0 they can't fight anymore.
 2. **Attack power (_ATP_)**- Contributes to the _arts_ damage and basic attacks.
-3. **Dexterity (_DEX_)**- Offensively contributes to crit(%); defensively to evasion, damage reduction is computed using the hero's DEX - enemy's DEX (compared to a floor value).
+3. **Dexterity (_DEX_)**- Offensively contributes to crit(%); defensively to evasion, which is a damage reduction computed using the hero's DEX - enemy's DEX (compared to a floor value).
 4. **Defense (_DEF_)**- Damage reduction (%). Can be decreased in a turn by Penetration (down to a minimum).
 5. **Resistance (_RES_)**- Status failure (%). This is reduced by 1/n where n is the number of successively resisted status. It resets to the original value when the Hero is affected by a status. It also reduces critical hit chance: enemy crit(%) - RES (%) = resulting crit chance; the resulting chance is increased for each failed crit.
 6. **Speed (_SPD_)**- Determines the time a Hero is allowed to move for in Move phase.
