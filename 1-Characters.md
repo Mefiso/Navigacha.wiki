@@ -34,7 +34,7 @@ Heroes are classified according to their type of combat.
 * **Spellslinger**: Powerful marksman that specializes in ranged attacks/healing. They are usually master users of the elements.
 
 ## Elements
-Each hero can control one or two Forces. They determine to which attacks they are vulnerable and to which they are resistant.
+Each hero can control one or two Forces. They determine which attacks they are vulnerable to and to which they are resistant.
 
 ## Stats
 Heroes have 7 base stats:
