@@ -4,7 +4,7 @@ There are many dimensions, known as the Planes of Existence. In each of them, on
 Since the arrival of the travelers and the appearance of the navigation magic, creatures of different Planes have mixed. You can now find people from a race that are not living in their original Plane. 
 
 Known races:
-1. 
+2. 
 
 # Navigators
 The navigators, or travelers, are creatures that appeared suddenly in 2 different Planes and that were unknown there. They cannot control any of the elements, but instead they have the navigation magic, that allows them to travel between Planes. Navigators call the native races of the Planes "Planars".
