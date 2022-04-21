@@ -6,7 +6,7 @@ Planes and their dungeons
 2. Spawn points
 3. Hazard
     * Movables/not
-    * Trigger: art phase, chrono bomb, movement, tactical phase. 
+    * Trigger: art phase, chrono bomb, tactical phase. 
     * Effect: damage, status, teleport, spawner (enemy), spawner (orbs).
 4. Hero spawn points.
 
