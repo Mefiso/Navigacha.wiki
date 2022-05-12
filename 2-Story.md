@@ -7,7 +7,7 @@ There are many worlds, known as the Planes of Existence, that are distinct and u
 The inhabitants and environments in different Planes may differ a lot or may not. But the laws of nature and magic that govern them are the same. 
 ## Magic
 
-![](https://drive.google.com/file/d/1PpdFF66s5cFb4YyxceJyQJlIhznYkGlH/view?usp=sharing)
+![](https://lh3.googleusercontent.com/db-vHwzzYu0HiRsrasDkJVEKlqLH3josDvC1KE50Cflgffr8P5QOCKeOahyS6AgJ8bHE-ADTbox9xZC0wdjQ_zeILHgKiWftUjTD9NPinXAn0nTDO5H5BGVeMpqlGvPLtjTW206AgZtavxFIgTiqZ_ksXfAv9bIjLibCp-uWz0byFZQRSMjTIhgNPQ7rtEelgayuoyb8DniRqi44GtfeHMFSmHmrjYb342rJqFFvL1O8woNt2OD5ImNWfIM6R97bmcrdL-23jmBg3S3uXsSfuG7EH6f97sao5FbgVbFlhI8f9ekJyGDXo0oDv-7t32XmKL5N3ZwBhyxeQEgUh0wrZSfj4N3Ol--pqwlCT6geFs4FYCq0aOkWlIhhQZx5qEdKhB0glJsHDL_cYVfzIenhORiA2M2AL0wVQDmz5vOPp4BxJpyaOrbx9dXiMFrlxeQouFGMMhppRUP0P0tqSI3BkSNwSyU83GjAEIlo57Ew3N5fZmbSCd6MUL_ZnOip4LCqqkJT0DKVRlPPvPr9QcIfoVFLtdbqsP_8zJPzHRm2eatH9C3_idOX8pfB72eBjTvsvNnF_2YdQPlgklAIObp7rfU_wo5RQyFKqdVkEdk6TyYOqIo0-NlaUXQgKfIPhHJCqhsGfjGsVhcGafXpkEox3TRmPxWWj-Yp296pqONh-hTfzcDECh6GzKrJxIrIT-XKOCdUm3YPj98ungnJHXhcJ0hU8k5B2BoyEd1tLJT2Bg_ZNvmMkkHe2khHpkJ_9CdkbmMEUkUclvgDze_TJWhugq22uUYdWrPituTnFxslmgeExQTTGFXBsXi2gjxWK4P75MReXrEqBdnQDslZWAtJ_VdnNDke4dWUIwcvjKcE8uX9_7HNt5k-mrJxRNLKaKBggNC9uwkbG5EA1dWf22Hg8ueHoXXvVVlIX0TtHwAy=w327-h257-no?authuser=0)
 
 There are several types of magic (7), also called “elements” or “forces”, and each creature of the Planes can control one or two of them. 
 
