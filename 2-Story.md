@@ -20,7 +20,7 @@ There are several types of magic (7), also called “elements” or “forces”
 * **Gravity**: Controls gravitational force.
 
 ## Navigation
-X years ago, in 2 of the Planes, started appearing strange individuals of unknown race (unknown that Plane they arrived at, at least). 
+X years ago, in 2 of the Planes, started appearing strange individuals of unknown race (unknown in the Planes they arrived at, at least). 
 
 They were not akin to any of the 7 types of magic. But instead, they had powers unseen before on those Planes. They could find things and treasures strangely easily, they could predict some people's movements, they always knew the quickest routes to everywhere, and they could even teleport people and things up to a certain point. But more importantly, they could travel through Planes! This new magic was called the Navigation.
 
