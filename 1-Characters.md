@@ -1,10 +1,19 @@
 # Creatures from the Planes (Planars)
-There are many dimensions, known as the Planes of Existence. In each of them, one or more intelligent races exist. Some are more different than others, but all of them share a trait: every creature can control one or two of the seven elements. 
+There are many dimensions, known as the Planes of Existence. In each of them, one or more intelligent races exist. Some are more different than others, but all of them share a trait: every creature can control one or two of the seven elements.
 
-Since the arrival of the travelers and the appearance of the navigation magic, creatures of different Planes have mixed. You can now find people from a race that are not living in their original Plane. 
+Each Plane have one or more native intelligent Planar species. And, since some Planes are very similar to others -like different versions of the same thing-, they can contain the same species (or variations of the same). _This argument can be used to justify differences in Planar designs and stories of the same species._
 
-Known races:
-2. 
+Since the arrival of the travelers and the appearance of the navigation magic, creatures of different Planes have mixed. You can now find people from a race that are not living in their original Plane.
+
+## Known Planar species
+1. Planetarian ( _placeholder name_ ):
+2. Crustacean ( _placeholder name_ ):
+3. Skelly ( _placeholder name_ ):
+4. Brasser ( _placeholder name_ ):
+5. Celestial ( _placeholder name_ ):
+6. Fish-eldritch ( _placeholder name_ ):
+7. Infernal ( _placeholder name_ ):
+8. Elfey ( _placeholder name_ ):
 
 # Navigators
 The navigators, or travelers, are creatures that appeared suddenly in 2 different Planes and that were unknown there. They cannot control any of the elements, but instead they have the navigation magic, that allows them to travel between Planes. Navigators call the native races of the Planes "Planars".
