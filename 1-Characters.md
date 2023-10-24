@@ -49,16 +49,16 @@ Each hero can control one or two Forces. They determine which attacks they are v
 Heroes have 7 base stats:
 1. **Health points (_HP_)**- When they drop to 0 they can't fight anymore.
 2. **Attack power (_ATP_)**- Contributes to the _arts_ damage and basic attacks.
-3. **Dexterity (_DEX_)**- Offensively contributes to crit(%); defensively to evasion, which is a damage reduction computed using the hero's DEX - enemy's DEX (compared to a floor value).
+3. **Dexterity (_DEX_)**- For every damage instance, `Crit chance = ΔDEX/defender DEX` is calculated. `Crit chance > 0: chance of x1.2 skill damage received; Crit chance < 0: chance of x0.8 skill damage received;`. `Crit chance > 1: discredit chance = (crit chance - 1)`. Discredited enemies suffer a 69% defense debuff until the end of combat.
 4. **Defense (_DEF_)**- Damage reduction (%). Can be decreased in a turn by Penetration (down to a minimum).
-5. **Resistance (_RES_)**- Status failure (%). This is reduced by 1/n where n is the number of successively resisted status. It resets to the original value when the Hero is affected by a status. It also reduces critical hit chance: enemy crit(%) - RES (%) = resulting crit chance; the resulting chance is increased for each failed crit.
+5. **Resistance (_RES_)**- Status failure (%). This is reduced by 1/n where n is the number of successively resisted status. It resets to the original value when the Hero is affected by a status. It also limits critical hit streaks: `crit chance[n+1]=crit chance[n] - RES/n, where n>0`; resets when critical hit is resisted. 
 6. **Speed (_SPD_)**- Determines how much time a Hero is allowed to move for in Move phase. Also, how many basic attacks they can perform.
 7. **Penetration (_PEN_)**- Each basic attack lowers enemy defense by this value, it gets reset to its' original value every turn.
 
 As explained above, there are two hidden stats: critical hit chance, and evasion. These stats are computed in real time in combat. The critical hit chance is the result of `hero's DEX converted to crit (%) - enemy's RES (%)` and then incremented by each consecutive failed crit. Evasion is a type of damage reduction which is basically the result of `hero's DEX - enemy's DEX`.
 
 ## Arts
-The way in which Heroes manifest the forces. Each Hero knows two exclusive arts and they must be associated with one of the Hero's elements. These arts have 2 upgrades.
+The way in which Heroes manifest the forces. Each Hero knows two exclusive arts and they must be associated with one of the Hero's elements. These arts have 2 upgrades, which are unlocked in special stages where only the corresponding hero can enter.
 
 ## Jobs
 Alternate versions of a Hero with slightly different design, stats and arts. They can be unlocked by obtaining copies of the same Hero in the gacha.
