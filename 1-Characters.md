@@ -55,8 +55,6 @@ Heroes have 7 base stats:
 6. **Speed (_SPD_)**- Determines how much time a Hero is allowed to move for in Move phase. Also, how many basic attacks they can perform.
 7. **Penetration (_PEN_)**- Each basic attack lowers enemy defense by this value, it gets reset to its' original value every turn.
 
-As explained above, there are two hidden stats: critical hit chance, and evasion. These stats are computed in real time in combat. The critical hit chance is the result of `hero's DEX converted to crit (%) - enemy's RES (%)` and then incremented by each consecutive failed crit. Evasion is a type of damage reduction which is basically the result of `hero's DEX - enemy's DEX`.
-
 ## Arts
 The way in which Heroes manifest the forces. Each Hero knows two exclusive arts and they must be associated with one of the Hero's elements. These arts have 2 upgrades, which are unlocked in special stages where only the corresponding hero can enter.
 
