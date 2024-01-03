@@ -10,7 +10,7 @@ Planes and their dungeons
     * Effect: damage, status, teleport, spawner (enemy), spawner (orbs).
 4. Hero spawn points.
 
-## Data file structure
+## Data file structure [DEPRECATED]
 ### Dungeons
 Contains fields: ID, name, stagesID (list of ID), plane number, dungeon type, connections (dict with name and pair of connected stages' IDs);
 
