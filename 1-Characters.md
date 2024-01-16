@@ -1,19 +1,19 @@
 # Creatures from the Planes (Planars)
-There are many dimensions, known as the Planes of Existence. In each of them, one or more intelligent races exist. Some are more different than others, but all of them share a trait: every creature can control one or two of the seven elements.
+There are many dimensions, known as the Planes of Existence. In each of them, one or more intelligent species exist. Some of these races are similar, others quite different, but all of them share a trait: every creature can control one or two of the seven elements.
 
 Each Plane have one or more native intelligent Planar species. And, since some Planes are very similar to others -like different versions of the same thing-, they can contain the same species (or variations of the same). _This argument can be used to justify differences in Planar designs and stories of the same species._
 
-Since the arrival of the travelers and the appearance of the navigation magic, creatures of different Planes have mixed. You can now find people from a race that are not living in their original Plane.
+Since the arrival of the travelers and the appearance of the navigation magic, creatures of different Planes have mixed. You can now find people from a species that are not living in their original Plane.
 
 ## Known Planar species
-1. Planetarian ( _placeholder name_ ):
-2. Crustacean ( _placeholder name_ ):
-3. Skelly ( _placeholder name_ ):
-4. Brasser ( _placeholder name_ ):
-5. Celestial ( _placeholder name_ ):
-6. Fish-eldritch ( _placeholder name_ ):
-7. Infernal ( _placeholder name_ ):
-8. Elfey ( _placeholder name_ ):
+1. Planetarian ( _placeholder name_ ): look like crystal balls with a galaxy inside. They have glove-like hands floating around and usually wear a cloak. But they can have other anthropomorphic features.
+2. Crustacean ( _placeholder name_ ): anything from a fucking crab to a shrimp-man. Including lobstrosities.
+3. Skelly ( _placeholder name_ ): indeed.
+4. Brasser ( _placeholder name_ ): beings made of brass or with high density of it. See brass warriors for reference.
+5. Celestial ( _placeholder name_ ): based on _any_ of the biblical angelical choirs. Namely: angels, archangels, principalities, powers, virtues, dominions, thrones (ophanim), cherubim, seraphim.
+6. Fish-eldritch ( _placeholder name_ ): that, eldritch horrors with more or less fish/sea based appearance.
+7. Infernal ( _placeholder name_ ): devil-like appearance.
+8. Elfey ( _placeholder name_ ): name comes from elf+fey, so those are your references. They always have some kind of horns. To be precise, there are at least seven variations of elfey species, one for each element. So each elfey species variation is affiliated with one specific element, and that shows both in his colors, shape and horns. _Note: elfeys are not necessarily single-element. For example, earthbound elfeys can be earthbound+E.M., earthbound+arcane, purely earthbound, etc._
 
 # Navigators
 The navigators, or travelers, are creatures that appeared suddenly in 2 different Planes and that were unknown there. They cannot control any of the elements, but instead they have the navigation magic, that allows them to travel between Planes. Navigators call the native races of the Planes "Planars".
@@ -37,7 +37,7 @@ The navigators Guild created ranks among their adventuring members. The higher t
 They are planars that have a knack for combat. The Navigator's Guild created the "Hero System": the formalization of the old pacts navigators made with planar warriors; travelers obtain help to clear the Dungeons and warriors receive part of the loot and a salary in exchange. Warriors all over the (discovered) Planes, can enroll. When a Navigator needs a Hero, they use an invocation circle to teleport randomly one of the enrolled Heroes, and they sign a contract (so Heroes are the core of the gacha system).
 
 ## Classes
-Heroes are classified according to their type of combat. 
+Heroes are classified according to their combat style. 
 * **Blademasters**: Strong and/or agile warriors that use some kind of bladed weapon to slash and pierce the enemy. In gameplay combat they swap positions with the enemies they run through.
 * **Juggernauts**: Mighty and bulky warriors that use their unstoppable advance to push enemies and protect allies. They tend to wield slow, big weapons and/or shields. In gameplay combat they push the enemies they run through.
 * **Spellslinger**: Powerful marksman that specializes in ranged attacks/healing. They are usually master users of the elements.
