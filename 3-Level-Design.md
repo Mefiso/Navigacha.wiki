@@ -4,7 +4,7 @@ Planes and their dungeons
 ## Square types
 1. Obstacles
 2. Spawn points
-3. Hazard
+3. Interactables (Hazards, etc)
     * Movables/not
     * Trigger: art phase, chrono bomb, tactical/moving phase. 
     * Effect: damage, status, teleport, spawner (enemy), spawner (orbs).
