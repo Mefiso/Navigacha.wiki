@@ -32,18 +32,8 @@ v\:* {behavior:url(#default#VML);}
 o\:* {behavior:url(#default#VML);}
 w\:* {behavior:url(#default#VML);}
 .shape {behavior:url(#default#VML);}
-</style>
-<![endif]-->
-<title>DIRECTRICES SOBRE LA REALIZACIÓN DEL TRABAJO FIN DE MASTER</title>
-<!--[if gte mso 9]><xml>
- <o:DocumentProperties>
-  <o:Author>MARIA JOSE GARCIA SANTACRUZ</o:Author>
-  <o:Version>16.00</o:Version>
- </o:DocumentProperties>
- <o:OfficeDocumentSettings>
-  <o:AllowPNG/>
- </o:OfficeDocumentSettings>
-</xml><![endif]-->
+
+
 <link rel=themeData
 href="file:////Users/Noelia/Library/Group%20Containers/UBF8T346G9.Office/TemporaryItems/msohtmlclip/clip_themedata.thmx">
 <link rel=colorSchemeMapping
