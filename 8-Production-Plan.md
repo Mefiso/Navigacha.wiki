@@ -9,7 +9,7 @@ A milestone every 3 months. A milestone will consist of 3 sprints (one month eac
 * Dummy mockup enemy A.I. -Programming-
 * Completed first iteration 1 hero: presentation drawing, concept stats, skills, name and story (idea). -Game design + Art + Writing-
 * 3 other concepts of heroes: names, basic identity. -Game desing + Art-
-* 1 other advanced concept art. -Art-
+* 1 presentation drawing enemy. -Art-
 * General story outline. -Writing-
 
 ## MS2 - Combat and heroes
