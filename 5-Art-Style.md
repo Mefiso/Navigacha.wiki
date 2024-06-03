@@ -1,6 +1,8 @@
 # UI / UX
 
-**DEFINITION OF THE DIFFERENT RACES:**
+# PLANAR AND MAGIC
+
+## DEFINITION OF THE DIFFERENT RACES
 * _Planetarian_: No necesitan tener características antropomórficas. Raza free form. Guants i capa. Y molan. "Lo que le salga del culo a la Marta".
 * _Crustacean_: Facil. Tirant cap a un human amb features de cranc.
 * _Skelly_: Humanos muertos.
