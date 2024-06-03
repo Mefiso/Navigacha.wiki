@@ -1,8 +1,8 @@
 # UI / UX
 
-# PLANAR AND MAGIC
+# Planars and magic
 
-## DEFINITION OF THE DIFFERENT RACES
+## Definition of different races
 * _Planetarian_: No necesitan tener características antropomórficas. Raza free form. Guants i capa. Y molan. "Lo que le salga del culo a la Marta".
 * _Crustacean_: Facil. Tirant cap a un human amb features de cranc.
 * _Skelly_: Humanos muertos.
@@ -12,7 +12,7 @@
 * _Infernal_: Tifflings (rojos/negros con cuernos). Importante que tengan tattoos de magia ("Majutsu no Index").
 * _Elfey_: Un arquetipo de elfo para cada magia. También tendrán cuernos pero cuquis.
 
-**VISUAL CUES FOR EVERY MAGIC:**
+## Visual cues for every magic
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
