@@ -1,9 +1,9 @@
 # Hardware target
 Android.
 # Code Style
-Variable names: camelCase
-Functions, classes and enum names: PascalCase
-Enum values: SNAKE_CASE
+* Variable names: camelCase
+* Functions, classes and enum names: PascalCase
+* Enum values: SNAKE_CASE
 
 ## File layout
 Apply the following order recursively. That is, inside one of the listed items, follow the same order as in a file:
